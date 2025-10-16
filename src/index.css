@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+nav ul a.active{
+    text-decoration: underline;
+    color: yellowgreen;
+    font-weight: 600;
+}
